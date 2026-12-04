@@ -11,4 +11,4 @@
 
 **Portfolio-Lab** tests whether a portfolio plan can cover a bill on its due date.
 
-[Sorenst](https://sorenst.com/) · [Article](https://sorenst.com/#/project/portfolio-lab/articles) · [Architecture](https://sorenst.com/#/project/portfolio-lab/architecture) · [Lab](https://sorenst.com/#/project/portfolio-lab/lab)
+Personal Blog [Sorenst](https://sorenst.com/) · [Article](https://sorenst.com/#/project/portfolio-lab/articles) · [Architecture](https://sorenst.com/#/project/portfolio-lab/architecture) · [Lab](https://sorenst.com/#/project/portfolio-lab/lab)
